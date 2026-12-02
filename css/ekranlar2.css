@@ -1,0 +1,55 @@
+/* Gelir Gider Takip - ARAYÜZ-2 ekranları için YENİ kurallar (Kartlar, Borç, Birikim, Grafik).
+   Prototipin CSS'i temel.css'tedir; burada yalnız prototipte olmayan öğeler var. */
+
+/* ---------- kart renkleri (data-renk; prototip Round 5 sakin tonları) ---------- */
+.cc[data-renk=yesil],.p2-renk i[data-renk=yesil]{background:radial-gradient(120% 90% at 0% 0%,#2D5A55 0%,transparent 55%),linear-gradient(145deg,#1B3433,#0C1B1C)}
+.cc[data-renk=mor],.p2-renk i[data-renk=mor]{background:radial-gradient(120% 90% at 100% 0%,#5B3C86 0%,transparent 55%),linear-gradient(145deg,#3D2A5C,#1E143A)}
+.cc[data-renk=mavi],.p2-renk i[data-renk=mavi]{background:radial-gradient(120% 90% at 0% 0%,#2F5C8A 0%,transparent 55%),linear-gradient(145deg,#1D3A5C,#0E1C33)}
+.cc[data-renk=kirmizi],.p2-renk i[data-renk=kirmizi]{background:radial-gradient(120% 90% at 100% 0%,#7A3A3F 0%,transparent 55%),linear-gradient(145deg,#4E2427,#261113)}
+.cc[data-renk=turuncu],.p2-renk i[data-renk=turuncu]{background:radial-gradient(120% 90% at 0% 0%,#8A5A2F 0%,transparent 55%),linear-gradient(145deg,#5C3A1D,#2E1C0E)}
+.cc[data-renk=lacivert],.p2-renk i[data-renk=lacivert]{background:radial-gradient(120% 90% at 100% 0%,#3F3C86 0%,transparent 55%),linear-gradient(145deg,#2B2A5C,#15143A)}
+.cc[data-renk=gri],.p2-renk i[data-renk=gri]{background:radial-gradient(120% 90% at 0% 0%,#4A4A52 0%,transparent 55%),linear-gradient(145deg,#2E2E33,#17171A)}
+.cc[data-renk=altin],.p2-renk i[data-renk=altin]{background:radial-gradient(120% 90% at 100% 0%,#8A7535 0%,transparent 55%),linear-gradient(145deg,#5C4D22,#2E2610)}
+.cc.kapali{opacity:.6}
+.cc-fill .lr{gap:8px}
+
+/* "Kart ekle" karusel öğesi */
+.cc.yeni{width:150px;align-items:center;justify-content:center;gap:8px;background:transparent;color:var(--blue-t);box-shadow:inset 0 0 0 2px var(--sep)}
+.cc.yeni::before{display:none}
+.cc-yeni-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:color-mix(in srgb,var(--blue) 14%,transparent)}
+.cc-yeni-y{font-size:var(--fs-sub);font-weight:510}
+
+/* kart seçimi: uzun kart adları taşmasın */
+#cardSeg button{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* kart formu: renk seçimi */
+.p2-renkler{display:flex;flex-wrap:wrap;gap:8px}
+.p2-renk{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.p2-renk i{display:block;width:36px;height:36px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}
+.p2-renk[aria-checked=true]{box-shadow:inset 0 0 0 3px var(--blue)}
+
+/* krediler: satırın tamamı dokunulabilir */
+.p2-kredi{display:block;width:100%;text-align:left}
+.p2-kredi .mbar .lr span{color:var(--tx2)}
+
+/* ---------- Birikim ---------- */
+.p2-duz{position:absolute;top:14px;right:14px;color:var(--blue-t);background:color-mix(in srgb,var(--blue) 12%,transparent);z-index:1}
+.goal>.p2-gbas{margin-left:76px;margin-right:76px}
+.gold>.row-main{padding-right:84px}
+.p2-ikili{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.p2-ikili>:only-child{grid-column:1/-1}
+.p2-ikili .sbtn{min-width:0}
+
+/* ---------- Borç: kişi ayrıntısı ---------- */
+.rel[data-bsil]{color:var(--red-t);background:var(--fill2,rgba(120,120,128,.24))}
+
+/* ---------- Grafik ---------- */
+/* kuruşlu tutarlar ve büyük yazıda değer sütunu daralmasın */
+.yr-row{grid-template-columns:44px minmax(0,1fr) auto}
+.yr-v{min-width:64px}
+/* yük çubuklarında tutar sütuna sığmazsa dikey yazılır */
+.bars.p2-dikey{height:236px}
+.bars.p2-dikey .bcol .v{writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;letter-spacing:0;line-height:1}
+
+/* kapanmış / iade edilmiş plan rozeti */
+.tring span.p2-rozet{font-size:11px;letter-spacing:-.02em}

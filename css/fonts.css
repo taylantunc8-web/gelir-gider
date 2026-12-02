@@ -1,0 +1,12 @@
+/* Gelir Gider Takip - yazi tipleri (SF Pro). Once cihazdaki, yoksa uygulamayla gelen dosya. */
+@font-face{font-family:'SFT';font-style:normal;font-weight:400;font-display:swap;src:local("SF Pro Text"),local("SF Pro Text Regular"),local("SFProText-Regular"),url('../fonts/sft-400.woff2') format('woff2')}
+@font-face{font-family:'SFT';font-style:normal;font-weight:500;font-display:swap;src:local("SF Pro Text Medium"),local("SFProText-Medium"),url('../fonts/sft-500.woff2') format('woff2')}
+@font-face{font-family:'SFT';font-style:normal;font-weight:600;font-display:swap;src:local("SF Pro Text Semibold"),local("SFProText-Semibold"),url('../fonts/sft-600.woff2') format('woff2')}
+@font-face{font-family:'SFT';font-style:normal;font-weight:700;font-display:swap;src:local("SF Pro Text Bold"),local("SFProText-Bold"),url('../fonts/sft-700.woff2') format('woff2')}
+@font-face{font-family:'SFD';font-style:normal;font-weight:400;font-display:swap;src:local("SF Pro Display"),local("SF Pro Display Regular"),local("SFProDisplay-Regular"),url('../fonts/sfd-400.woff2') format('woff2')}
+@font-face{font-family:'SFD';font-style:normal;font-weight:500;font-display:swap;src:local("SF Pro Display Medium"),local("SFProDisplay-Medium"),url('../fonts/sfd-500.woff2') format('woff2')}
+@font-face{font-family:'SFD';font-style:normal;font-weight:600;font-display:swap;src:local("SF Pro Display Semibold"),local("SFProDisplay-Semibold"),url('../fonts/sfd-600.woff2') format('woff2')}
+@font-face{font-family:'SFD';font-style:normal;font-weight:700;font-display:swap;src:local("SF Pro Display Bold"),local("SFProDisplay-Bold"),url('../fonts/sfd-700.woff2') format('woff2')}
+@font-face{font-family:'SFR';font-style:normal;font-weight:500;font-display:swap;src:local("SF Pro Rounded Medium"),local("SFProRounded-Medium"),url('../fonts/sfr-500.woff2') format('woff2')}
+@font-face{font-family:'SFR';font-style:normal;font-weight:600;font-display:swap;src:local("SF Pro Rounded Semibold"),local("SFProRounded-Semibold"),url('../fonts/sfr-600.woff2') format('woff2')}
+@font-face{font-family:'SFR';font-style:normal;font-weight:700;font-display:swap;src:local("SF Pro Rounded Bold"),local("SFProRounded-Bold"),url('../fonts/sfr-700.woff2') format('woff2')}
