@@ -816,3 +816,38 @@ html[data-size=xl]{--fs-amt-in:38px}
 /* Son kabul: yazı olarak mavi ve kırmızı iki temada da ≥7:1 (dolgular aynı) */
 :root{--red-t:#FFA09B;--blue-t:#7DBDFF}   /* koyu: kart ve ikincil zeminde (#2C2C2E) de ≥7:1 */
 [data-theme=light]{--blue-t:#002E9E;--red-t:#A0000E}
+
+/* ===================== Yazı ölçeği (patron: "yazılar hâlâ büyük") — TEK YER =====================
+   Normal: gövde 15 (iOS Small). Büyük = eski Normal (gövde 17). Çok büyük = gövde 19.
+   --k: sabit px yazılmış yazıların ölçek çarpanı (Normal 15/17, Büyük 1, Çok büyük 19/17).
+   Kök yazı boyu da --k ile ölçeklenir (rem ile yazılmış eski kurallar). Dokunma alanları değişmez. */
+:root{--k:.8824;
+  --fs-hero:30px;--fs-title:30px;--lh-title:36px;--fs-sect:18px;--lh-sect:22px;--fs-head:15px;--lh-head:20px;
+  --fs-body:15px;--lh-body:20px;--fs-sub:13px;--lh-sub:18px;--fs-foot:13px;--lh-foot:18px;--fs-tab:12px;--fs-key:25px;--fs-amt-in:30px}
+html[data-size=large]{--k:1;
+  --fs-hero:34px;--fs-title:34px;--lh-title:41px;--fs-sect:20px;--lh-sect:25px;--fs-head:17px;--lh-head:22px;
+  --fs-body:17px;--lh-body:22px;--fs-sub:15px;--lh-sub:20px;--fs-foot:15px;--lh-foot:20px;--fs-tab:14px;--fs-key:28px;--fs-amt-in:34px}
+html[data-size=xl]{--k:1.1176;
+  --fs-hero:34px;--fs-title:36px;--lh-title:43px;--fs-sect:22px;--lh-sect:28px;--fs-head:19px;--lh-head:24px;
+  --fs-body:19px;--lh-body:24px;--fs-sub:17px;--lh-sub:22px;--fs-foot:16px;--lh-foot:21px;--fs-tab:15px;--fs-key:30px;--fs-amt-in:36px}
+html,html[data-size=large],html[data-size=xl]{font-size:calc(16px * var(--k))}
+/* sabit px yazılar değişkene bağlandı (eski değer × --k) */
+.tile .big{font-size:calc(22px * var(--k));line-height:calc(28px * var(--k))}
+.donut .mid b{font-size:calc(24px * var(--k));line-height:calc(30px * var(--k))}
+.cc-name{font-size:calc(20px * var(--k))}
+.stepper b{font-size:calc(22px * var(--k))}
+.stepper button{font-size:calc(26px * var(--k))}
+.amt-disp.long{font-size:calc(28px * var(--k))}
+.amt-disp .cur{font-size:calc(18px * var(--k))}
+.bcol .v{font-size:calc(15px * var(--k))}
+.row.paid .okline,.swb,.sbtn{font-size:calc(15px * var(--k))}
+.btn{font-size:calc(17px * var(--k))}
+.fab{font-size:calc(16px * var(--k))}
+.key{font-size:calc(26px * var(--k))}
+.calnav button,.yr-sw button{font-size:calc(22px * var(--k))}
+.net-amt{font-size:calc(28px * var(--k))}
+.kesilir{font-size:calc(15px * var(--k));line-height:calc(20px * var(--k))}
+/* görünür kapsül düğmeler orantılı incelir; dokunma alanı ::before ile en az 44 px kalır */
+.paybtn,.rel,.toast button,.pnav .bugunb{font-size:calc(15px * var(--k));line-height:calc(20px * var(--k));height:calc(32px * var(--k));padding:0 calc(12px * var(--k))}
+.paybtn::before,.rel::before,.toast button::before,.pnav .bugunb::before{content:'';position:absolute;left:-8px;right:-8px;top:calc((44px - 100%) / -2);bottom:calc((44px - 100%) / -2)}
+.fab.kucuk{font-size:0}

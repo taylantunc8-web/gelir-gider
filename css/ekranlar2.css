@@ -49,7 +49,7 @@
 .yr-v{min-width:64px}
 /* yük çubuklarında tutar sütuna sığmazsa dikey yazılır */
 .bars.p2-dikey{height:236px}
-.bars.p2-dikey .bcol .v{writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;letter-spacing:0;line-height:1}
+.bars.p2-dikey .bcol .v{writing-mode:vertical-rl;transform:rotate(180deg);font-size:max(11px,calc(13px * var(--k)));letter-spacing:0;line-height:1}
 
 /* kapanmış / iade edilmiş plan rozeti */
-.tring span.p2-rozet{font-size:11px;letter-spacing:-.02em}
+.tring span.p2-rozet{font-size:max(11px,calc(11px * var(--k)));letter-spacing:-.02em}

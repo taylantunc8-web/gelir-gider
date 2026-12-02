@@ -113,7 +113,7 @@
       '<div class="mbar" style="text-align:left">' + GG.ui.cubuk([{ deger: o.birikenK, renk: 'var(--green)' }, { deger: o.kalanK, renk: 'var(--elev)' }]) +
       '<div class="lr"><b class="tn">' + tl(o.birikenK) + ' biriktirdiniz</b><span class="tn">' + tl(o.kalanK) + ' kaldı</span></div></div>' +
       '<p class="cap" style="text-align:left;margin-top:4px">Hedef: ' + tl(o.hedefK) + '</p>' +
-      '<div class="steprow" style="text-align:left"><span>' + esc(tarih) + '</span><div class="stepper"><button type="button" class="press" data-gm="-1" data-h="' + esc(hd.id) + '" aria-label="Hedef tarihini öne al"' + (!hd.hedefAy || o.tarihGecti || o.kalanAy <= 1 ? ' disabled style="opacity:.35"' : '') + '>−</button><b aria-live="polite" style="font-size:15px;min-width:64px">' + ayMetni + '</b><button type="button" class="press" data-gm="1" data-h="' + esc(hd.id) + '" aria-label="Hedef tarihini ileri al">+</button></div></div>' +
+      '<div class="steprow" style="text-align:left"><span>' + esc(tarih) + '</span><div class="stepper"><button type="button" class="press" data-gm="-1" data-h="' + esc(hd.id) + '" aria-label="Hedef tarihini öne al"' + (!hd.hedefAy || o.tarihGecti || o.kalanAy <= 1 ? ' disabled style="opacity:.35"' : '') + '>−</button><b aria-live="polite" style="font-size:calc(15px * var(--k));min-width:64px">' + ayMetni + '</b><button type="button" class="press" data-gm="1" data-h="' + esc(hd.id) + '" aria-label="Hedef tarihini ileri al">+</button></div></div>' +
       '<p class="sec" style="text-align:left;margin-top:8px;color:var(--tx)">' + alt + '</p>' +
       '<div class="p2-ikili"><button class="sbtn press" type="button" data-hekleme="' + esc(hd.id) + '">Para ekle</button>' +
       (o.birikenK > 0 ? '<button class="sbtn press" type="button" data-hcek="' + esc(hd.id) + '">Para çek</button>' : '') + '</div></div>';
@@ -131,7 +131,7 @@
     return '<div class="card gold stg" data-id="' + esc(v.id) + '">' +
       '<button type="button" class="rel press p2-duz" data-vduz="' + esc(v.id) + '" aria-label="' + esc(v.ad) + ' düzenle">Düzenle</button>' +
       '<div class="row-main"><span class="ic" style="--c:#FFD60A;width:52px;height:52px">' + ik(altin ? 'gold' : 'cash', 28) + '</span><div class="rt"><b>' + esc(v.ad) + '</b><small>' + esc(GG.para.miktarBicim(v.miktarBin) + (birim ? ' ' + birim : '')) + '</small></div></div>' +
-      '<div class="num" style="font-size:22px;font-weight:590;margin-top:14px;line-height:1.2">' + (deger != null ? tl(deger) : 'Fiyat girilmedi') + '</div>' +
+      '<div class="num" style="font-size:calc(22px * var(--k));font-weight:590;margin-top:14px;line-height:1.2">' + (deger != null ? tl(deger) : 'Fiyat girilmedi') + '</div>' +
       fiyatSat +
       '<button class="sbtn press" type="button" data-fiyat="' + esc(v.id) + '">Fiyat gir</button></div>';
   }
@@ -238,7 +238,7 @@
     var ayMetni = HF.ay ? GG.tarih.ayAdiYilli(HF.ay) : 'Tarih yok';
     var h = '<div class="lblh" style="margin-top:6px">Hedefin adı</div><input class="field" data-f="ad" maxlength="40" autocomplete="off" placeholder="Örnek: Tatil" aria-label="Hedefin adı" value="' + esc(HF.ad) + '">' + ferr(e.ad) +
       '<div class="lblh">Hedef tutarı (TL)</div><input class="field" data-f="tutar" inputmode="decimal" autocomplete="off" placeholder="Örnek: 20.000" aria-label="Hedef tutarı" value="' + esc(HF.tutar) + '">' + ferr(e.tutar) +
-      '<div class="steprow"><span>Hedef tarihi</span><div class="stepper"><button type="button" class="press" data-ha="-1" aria-label="Hedef tarihini öne al">−</button><b aria-live="polite" style="font-size:15px;min-width:96px">' + esc(ayMetni) + '</b><button type="button" class="press" data-ha="1" aria-label="Hedef tarihini ileri al">+</button></div></div>' +
+      '<div class="steprow"><span>Hedef tarihi</span><div class="stepper"><button type="button" class="press" data-ha="-1" aria-label="Hedef tarihini öne al">−</button><b aria-live="polite" style="font-size:calc(15px * var(--k));min-width:96px">' + esc(ayMetni) + '</b><button type="button" class="press" data-ha="1" aria-label="Hedef tarihini ileri al">+</button></div></div>' +
       (HF.ay ? '<button type="button" class="linkrow press" data-hayyok="1">Tarihi kaldır</button>' : '') + ferr(e.ay);
     if (HF.id) {
       var hd = bul(m.durum.hedefler, HF.id);

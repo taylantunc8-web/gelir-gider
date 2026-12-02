@@ -1,7 +1,7 @@
 /* Gelir Gider Takip - service worker. VARLIKLAR listesini araclar/surum.py yeniden yazar; elle düzenlemeyin. */
 'use strict';
 
-const SURUM = '1.0.0';
+const SURUM = '1.0.1';
 const ONBELLEK = 'gg-' + SURUM;
 
 const VARLIKLAR = [
